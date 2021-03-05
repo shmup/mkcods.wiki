@@ -1,11 +1,24 @@
-# api
+# mkcod
 
-https://docs.tweepy.org/en/latest/streaming_how_to.html
+## api
 
-* twit
-* quote
-* reply
+https://docs.tweepy.org/en/latest/api.html#API.update_status
 
-# resources
+cmd   | params   | desc
+------|---------|---
+twit  | `<string>` | sends a tweet
+quote | `<nick>`   | tweets the last msg <nick> has said in channel
+reply  | `<string>` | sends a tweet as a thread reply to the last tweet pasted in channel
+
+## streaming or polling
+
+We need to decide if we stream or search/query over some interval:
+
+* https://docs.tweepy.org/en/latest/streaming_how_to.html
+* https://developer.twitter.com/en/docs/twitter-api/rate-limits#v2-limits
+
+
+## resources
 
 * https://developer.twitter.com/ja/docs/basics/response-codes
+

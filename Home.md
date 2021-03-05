@@ -1,5 +1,11 @@
 # mkcod
 
+## stack
+
+1. python3
+2. https://github.com/tweepy/tweepy
+3. sqlite3
+
 ## api
 
 https://docs.tweepy.org/en/latest/api.html#API.update_status

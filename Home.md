@@ -27,6 +27,8 @@ We need to decide if we stream or search/query over some interval:
 ## brainstorm
 
 * where will this be hosted? can many people Own that?
+* what about a mqtt/irc bridge that fucks w/ mqtt client apps?
+  - https://github.com/eclipse/paho.mqtt.python
 
 
 ## resources
